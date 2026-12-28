@@ -1,2 +1,3 @@
 gui_app/fonts/*.c linguist-generated=true
 gui_app/images/*.c linguist-generated=true
+xiaozhi/third_party/** linguist-vendored=true

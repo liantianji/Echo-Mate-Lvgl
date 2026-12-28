@@ -28,7 +28,11 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(OUTPUT_PATH ${PROJECT_SOURCE_DIR}/bin)
 
 add_subdirectory(lvgl)          # LVGL 核心模块
-include(${CMAKE_CURRENT_SOURCE_DIR}/../../xiaozhi/ZhiBot/cmake/zhibot_native.cmake)
+set(ZHIBOT_NATIVE_CMAKE "${CMAKE_CURRENT_SOURCE_DIR}/xiaozhi/cmake/zhibot_native.cmake")
+if(NOT EXISTS "${ZHIBOT_NATIVE_CMAKE}")
+    set(ZHIBOT_NATIVE_CMAKE "${CMAKE_CURRENT_SOURCE_DIR}/../../xiaozhi/ZhiBot/cmake/zhibot_native.cmake")
+endif()
+include("${ZHIBOT_NATIVE_CMAKE}")
 add_subdirectory(gui_app)       # GUI_APP 应用模块
 add_subdirectory(utils)         # 公共工具模块
 add_subdirectory(common)        # common
