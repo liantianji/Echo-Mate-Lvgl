@@ -1,0 +1,31 @@
+# Build outputs
+/build/
+/bin/
+*.o
+*.a
+*.so
+*.so.*
+*.d
+*.out
+*.elf
+*.map
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Sensitive / local runtime configuration
+.env
+*.pem
+*.key
+*.log
+system_para.conf
+gaode_adcode.json
+
+# Backups and temporary files
+*.bak
+*.pre_*
+*.tmp
+*.swp
