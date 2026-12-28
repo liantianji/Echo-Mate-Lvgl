@@ -1,15 +1,22 @@
 # XiaoZhi LVGL9 native module
 
-本目录是 Echo-Mate 中小智运行时的 **LVGL 9 原生集成代码**，来自 Echo-Mate 项目中的
-LVGL9 native port，并参考/沿用上游 ZhiBot 的 runtime 代码：
-<https://github.com/Daofengql/ZhiBot>。
+本目录是 Echo-Mate 中小智运行时的 **LVGL 9 原生集成代码**。
+
+## 来源说明
+
+小智运行时核心及 native port 参考并源自上游项目 ZhiBot：
+
+- <https://github.com/Daofengql/ZhiBot>
+
+本仓库在其基础上结合 Echo-Mate 的 LVGL 9 界面层做了 native 集成，并移除了上游独立版使用的
+LVGL 8 显示实现，只保留接入 LVGL 9 所需的 runtime core、native bridge 和构建依赖。
 
 ## 包含内容
 
 - `src/`：小智语音/联网/OTA/MCP/HAL 与 `src/port/xiaozhi_native_bridge.*`
 - `cmake/zhibot_native.cmake`：把 `zhibot_core` 接入主 LVGL9 工程的配置
 - `assets/certs/`：标准 CA 证书包，编译时嵌入程序
-- `tools/embed_binary_c.py`、`tools/generate_xiaozhi_emotion_c.py`：资源生成工具
+- `tools/embed_binary_c.py`：证书嵌入工具
 - `third_party/cJSON/`、`third_party/mbedtls/`、`third_party/opus/`：运行依赖
 
 ## 明确不包含

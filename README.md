@@ -1,6 +1,7 @@
 # Echo-Mate-Lvgl
 
 > 本仓库源自 Echo-Mate 项目：<https://github.com/No-Chicken/Echo-Mate>
+> 其中小智 LVGL9 原生集成部分参考源自 ZhiBot：<https://github.com/Daofengql/ZhiBot>
 
 Echo-Mate 项目中 LVGL 9 界面层及小智 LVGL9 原生集成代码的快照，主要用于界面代码的展示、备份和交流。
 
